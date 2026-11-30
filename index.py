@@ -9,3 +9,5 @@ if temperature > 30:
     print("Opening the window")
 
 print("Check finished")
+
+print("Text day2")
