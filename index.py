@@ -8,6 +8,7 @@ if temperature > 30:
     print("Too hot!")
     print("Opening the window")
 
-print("Check finished")
 
 print("Text day2")
+
+print("Day3")
